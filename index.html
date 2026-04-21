@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevOps Pro Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-wrapper">
+        <aside class="sidebar">
+            <div class="logo">DevOps Flow</div>
+            <nav>
+                <div class="nav-item active">Dashboard</div>
+                <div class="nav-item">Issues</div>
+                <div class="nav-item">Releases</div>
+            </nav>
+            <div class="version-badge">System: v1.3</div>
+        </aside>
+
+        <main class="main-content">
+            <header class="top-bar">
+                <h2 id="view-title">Project: Collaborative Web App</h2>
+                <div class="user-profile">Developer Console</div>
+            </header>
+
+            <section class="control-panel" id="input-area">
+                <input type="text" id="taskInput" placeholder="New Issue: Describe bug or feature...">
+                <select id="priority">
+                    <option value="Low">Low Priority</option>
+                    <option value="Medium">Medium Priority</option>
+                    <option value="High">High Priority</option>
+                </select>
+                <button class="btn-add" onclick="addTask()">Deploy Task</button>
+            </section>
+
+            <section class="task-board">
+                <div class="board-column">
+                    <h3 id="board-label">Active Issues</h3>
+                    <ul id="taskList"></ul>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
